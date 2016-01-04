@@ -14,14 +14,14 @@ Here is a list of useful links.
 
 *List of R forums*
 
-*[R-dir](https://r-dir.com/community/forums.html). Personal favorite: [Stack Overflow](http://stackoverflow.com/questions/tagged/r). [Here](https://en.wikipedia.org/wiki/Stack_overflow) is an explanation of what stack overflow stands for.
+* [R-dir](https://r-dir.com/community/forums.html). Personal favorite: [Stack Overflow](http://stackoverflow.com/questions/tagged/r). [Here](https://en.wikipedia.org/wiki/Stack_overflow) is an explanation of what stack overflow stands for.
 
 *Blogs*
-*[R bloggers](http://www.r-bloggers.com).
+* [R bloggers](http://www.r-bloggers.com).
 
 *Twitter accounts that you may want to follow*
 
-*[R studio](https://twitter.com/rstudio)
-*[R studio tips](https://twitter.com/rstudiotips)
-*[One R Tip a Day](https://twitter.com/RLangTip)
-*[Hadley Wickham](https://twitter.com/hadleywickham)
+* [R studio](https://twitter.com/rstudio)
+* [R studio tips](https://twitter.com/rstudiotips)
+* [One R Tip a Day](https://twitter.com/RLangTip)
+* [Hadley Wickham](https://twitter.com/hadleywickham)

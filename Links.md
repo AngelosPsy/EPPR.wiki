@@ -12,4 +12,5 @@ Here is a list of useful links.
 * [R reference card 2.0] (https://cran.r-project.org/doc/contrib/Baggott-refcard-v2.pdf). An update reference card -- although I like the original one too much to not mention it.
 * [R Studio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/). A list of high quality cheatsheets provided by R studio (The Dutch translations of some of the sheets are also available on the same page). Be aware that most of the topics covered are quite advanced.
 
-
+*Twitter accounts that you may want to follow*
+@rstudio

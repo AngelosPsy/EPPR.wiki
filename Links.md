@@ -9,6 +9,7 @@ Here is a list of useful links.
 *Reading material*
 * [Google's R Style Guide](https://google.github.io/styleguide/Rguide.xml#object). Alternative style guides are also fine (e.g., [this one](http://adv-r.had.co.nz/Style.html)). You can chose the style guide you want, as long as you are consistent with it.
 * [R reference card] (https://cran.r-project.org/doc/contrib/Short-refcard.pdf). A reference card with R's basic functions.
+* [R reference card 2.0] (https://cran.r-project.org/doc/contrib/Baggott-refcard-v2.pdf). An update reference card -- although I like the original one too much to not mention it.
 * [R Studio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/). A list of high quality cheatsheets provided by R studio (The Dutch translations of some of the sheets are also available on the same page). Be aware that most of the topics covered are quite advanced.
 
 

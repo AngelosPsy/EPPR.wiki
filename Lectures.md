@@ -11,7 +11,7 @@ download the whole zip folder, otherwise you will get only the raw code -- which
 *NOTE*: I had to remove parts of the twitter code as it contained personal information. Apart from that,
 the rest of the code should work fine.
 
-The **example code** can be in the same folder under the name "exampleScriptShare.R". The HTML result
+The **example code** can be found in the same folder under the name "exampleScriptShare.R". The HTML result
 is under the name "exampleScriptShare.html". Be aware that if you want to run the code, you will generate 2000 csv files.
 If you want to generate a smaller number of samples (e.g., 20) change *1:2000* (see line 9 on the relevant script) to the number of sample you want (e.g., *1:20*).
 

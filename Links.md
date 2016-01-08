@@ -6,6 +6,7 @@ Here is a list of useful links.
 * [Slidify](http://slidify.org/). My slideshows are build using this amazing software.
 
 *Reading material*
+* [An introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html). The CRAN introduction to R. It is a great work but I think quite complicated for people who just starting learning R.
 * [R Data types](http://www.statmethods.net/input/datatypes.html). A nice summary of R data types.
 * [Google's R Style Guide](https://google.github.io/styleguide/Rguide.xml#object). Alternative style guides are also fine (e.g., [this one](http://adv-r.had.co.nz/Style.html)). You can chose the style guide you want, as long as you are consistent with it.
 * [R reference card] (https://cran.r-project.org/doc/contrib/Short-refcard.pdf). A reference card with R's basic functions.

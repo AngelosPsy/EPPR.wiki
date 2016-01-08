@@ -3,7 +3,6 @@ Here is a list of useful links.
 *Software*
 * [R on CRAN](https://cran.r-project.org/). You can download R from here, read the CRAN manuals for free etc.
 * [R Studio](https://www.rstudio.com/). You can download RStudio. Navigate the webpage for many valuable tools, such as Shiny, etc.
-
 * [Slidify](http://slidify.org/). My slideshows are build using this amazing software.
 
 *Reading material*
@@ -12,6 +11,9 @@ Here is a list of useful links.
 * [R reference card] (https://cran.r-project.org/doc/contrib/Short-refcard.pdf). A reference card with R's basic functions.
 * [R reference card 2.0] (https://cran.r-project.org/doc/contrib/Baggott-refcard-v2.pdf). An update reference card -- although I like the original one too much to not mention it.
 * [R Studio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/). A list of high quality cheatsheets provided by R studio (The Dutch translations of some of the sheets are also available on the same page). Be aware that most of the topics covered are quite advanced.
+
+*Websites with useful information*
+* [Quick-R](http://www.statmethods.net/). 
 
 *List of R forums*
 

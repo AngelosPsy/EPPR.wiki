@@ -1,5 +1,5 @@
 ## Lecture 1
-**(https://www.dropbox.com/s/kmz2n11j1fzyyl3/index.html?dl=0)[Slides]**
+[Slides](https://www.dropbox.com/s/kmz2n11j1fzyyl3/index.html?dl=0)
 
 Lecture 1 took place on the 19 of November 2015, from 12:00 to 13:45 at Utrecht University.
 The **slides** can be found in the folder "Lecture 1", under the name "Lecture1.html". The relevant

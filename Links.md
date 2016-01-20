@@ -15,14 +15,15 @@ Here is a list of useful links.
 * [R projects in R studio] (https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects). Your workflow can benefit vastly by using R projects.
 
 *Websites with R information*
-* [Quick-R](http://www.statmethods.net/). 
+* [Quick-R](http://www.statmethods.net/)
+* [Programiz](http://www.programiz.com/r-programming)
 
 *List of R forums*
 
 * [R-dir](https://r-dir.com/community/forums.html). Personal favorite: [Stack Overflow](http://stackoverflow.com/questions/tagged/r). [Here](https://en.wikipedia.org/wiki/Stack_overflow) is an explanation of what stack overflow stands for.
 
 *Blogs*
-* [R bloggers](http://www.r-bloggers.com).
+* [R bloggers](http://www.r-bloggers.com)
 
 *Twitter accounts that you may want to follow*
 

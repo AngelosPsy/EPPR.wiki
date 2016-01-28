@@ -22,3 +22,6 @@ For some **online** manuals, you can check the manuals on CRAN's website (Go to 
 
 ## Lecture 3
 [Slides](http://htmlpreview.github.io/?https://github.com/AngelosPsy/EPPR/blob/master/Lecture3/index.html)
+
+## Lecture 4
+[Slides](http://htmlpreview.github.io/?https://github.com/AngelosPsy/EPPR/blob/master/Lecture4/index.html)
